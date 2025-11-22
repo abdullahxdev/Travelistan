@@ -150,7 +150,7 @@ const Contact = () => {
                       onChange={handleChange}
                       className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-emerald-500 focus:border-emerald-500"
                     >
-                      <option value="">Select a subject</option>
+                      <option value="">Select a subject</option>              
                       {subjects.map(subject => (
                         <option key={subject} value={subject}>{subject}</option>
                       ))}

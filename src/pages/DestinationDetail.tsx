@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { MapPin, Star, Users, Heart, Share2, Calendar, Clock, Mountain, Camera, ArrowLeft } from 'lucide-react';
 import { destinations } from '../data/destinations';
