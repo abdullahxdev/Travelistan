@@ -104,6 +104,15 @@ travelistan/
 - **Chitral** - Hindu Kush mountain range
 - **Deosai Plains** - Land of giants and wildflowers
 
+## 👨‍💻 Author
+
+**Muhammad Abdullah**
+- GitHub: [@abdullahxdev](https://github.com/abdullahxdev)
+- LinkedIn: [Muhammad Abdullah](https://linkedin.com/in/mabdullahxdev)
+- Email: abdullahisdev@gmail.com
+
+---
+
 ## 🎯 Future Enhancements
 
 ### Backend Integration (MERN Stack)
